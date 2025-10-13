@@ -1,0 +1,23 @@
+form {
+    text-align: center;
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    cursor: pointer;
+    background-color: lightgrey;
+}
